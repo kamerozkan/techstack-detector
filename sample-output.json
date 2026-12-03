@@ -1,0 +1,382 @@
+[
+  {
+    "inputUrl": "gymshark.com",
+    "finalUrl": "https://us.checkout.gymshark.com/",
+    "domain": "us.checkout.gymshark.com",
+    "statusCode": 200,
+    "responseTimeMs": 199,
+    "blocked": false,
+    "technologyCount": 4,
+    "technologies": [
+      "Bazaarvoice",
+      "Cloudflare",
+      "Shop Pay",
+      "Shopify"
+    ],
+    "categories": {
+      "CDN & Hosting": [
+        "Cloudflare"
+      ],
+      "Ecommerce": [
+        "Shopify"
+      ],
+      "Payments": [
+        "Shop Pay"
+      ],
+      "Reviews": [
+        "Bazaarvoice"
+      ]
+    },
+    "cms": [],
+    "ecommerce": [
+      "Shopify"
+    ],
+    "frontend": [],
+    "cdn": [
+      "Cloudflare"
+    ],
+    "analytics": [],
+    "marketing": [],
+    "payments": [
+      "Shop Pay"
+    ],
+    "chat": [],
+    "detectedDetails": [
+      {
+        "name": "Cloudflare",
+        "category": "CDN & Hosting",
+        "version": null,
+        "confidence": 100,
+        "evidence": [
+          "header:cf-ray",
+          "header:server"
+        ]
+      },
+      {
+        "name": "Shopify",
+        "category": "Ecommerce",
+        "version": null,
+        "confidence": 100,
+        "evidence": [
+          "header:powered-by",
+          "cookie:_shopify_analytics",
+          "html"
+        ]
+      },
+      {
+        "name": "Shop Pay",
+        "category": "Payments",
+        "version": null,
+        "confidence": 80,
+        "evidence": [
+          "html"
+        ]
+      },
+      {
+        "name": "Bazaarvoice",
+        "category": "Reviews",
+        "version": null,
+        "confidence": 80,
+        "evidence": [
+          "html"
+        ]
+      }
+    ],
+    "hasSsl": true,
+    "server": "cloudflare",
+    "generator": null,
+    "checkedAt": "2026-12-03T06:19:17.591191+00:00",
+    "pageTitle": null,
+    "metaDescription": null,
+    "language": null,
+    "socialLinks": {}
+  },
+  {
+    "inputUrl": "allbirds.com",
+    "finalUrl": "https://www.allbirds.com/",
+    "domain": "www.allbirds.com",
+    "statusCode": 200,
+    "responseTimeMs": 370,
+    "blocked": false,
+    "technologyCount": 5,
+    "technologies": [
+      "Cloudflare",
+      "Google Tag Manager",
+      "Microsoft Clarity",
+      "Shop Pay",
+      "Shopify"
+    ],
+    "categories": {
+      "Analytics": [
+        "Google Tag Manager",
+        "Microsoft Clarity"
+      ],
+      "CDN & Hosting": [
+        "Cloudflare"
+      ],
+      "Ecommerce": [
+        "Shopify"
+      ],
+      "Payments": [
+        "Shop Pay"
+      ]
+    },
+    "cms": [],
+    "ecommerce": [
+      "Shopify"
+    ],
+    "frontend": [],
+    "cdn": [
+      "Cloudflare"
+    ],
+    "analytics": [
+      "Google Tag Manager",
+      "Microsoft Clarity"
+    ],
+    "marketing": [],
+    "payments": [
+      "Shop Pay"
+    ],
+    "chat": [],
+    "detectedDetails": [
+      {
+        "name": "Google Tag Manager",
+        "category": "Analytics",
+        "version": null,
+        "confidence": 80,
+        "evidence": [
+          "html"
+        ]
+      },
+      {
+        "name": "Microsoft Clarity",
+        "category": "Analytics",
+        "version": null,
+        "confidence": 80,
+        "evidence": [
+          "html"
+        ]
+      },
+      {
+        "name": "Cloudflare",
+        "category": "CDN & Hosting",
+        "version": null,
+        "confidence": 100,
+        "evidence": [
+          "header:cf-ray",
+          "header:server"
+        ]
+      },
+      {
+        "name": "Shopify",
+        "category": "Ecommerce",
+        "version": null,
+        "confidence": 100,
+        "evidence": [
+          "header:powered-by",
+          "cookie:_shopify_analytics",
+          "html"
+        ]
+      },
+      {
+        "name": "Shop Pay",
+        "category": "Payments",
+        "version": null,
+        "confidence": 80,
+        "evidence": [
+          "html"
+        ]
+      }
+    ],
+    "hasSsl": true,
+    "server": "cloudflare",
+    "generator": null,
+    "checkedAt": "2026-12-03T06:19:18.906414+00:00",
+    "pageTitle": "Allbirds: Comfortable, Sustainable Shoes & Apparel",
+    "metaDescription": "Allbirds: The world’s most comfortable shoes, flats, and clothing made with natural materials like merino wool and eucalyptus. FREE shipping & returns.",
+    "language": "en-US",
+    "socialLinks": {
+      "twitter": "https://twitter.com/allbirds",
+      "github": "https://github.com/allbirds",
+      "youtube": "https://www.youtube.com/channel/UCnGErLCau5qNJ0Xwe6uEyTw",
+      "instagram": "https://www.instagram.com/allbirds",
+      "facebook": "https://www.facebook.com/weareallbirds"
+    }
+  },
+  {
+    "inputUrl": "colourpop.com",
+    "finalUrl": "https://colourpop.com/",
+    "domain": "colourpop.com",
+    "statusCode": 200,
+    "responseTimeMs": 1655,
+    "blocked": false,
+    "technologyCount": 10,
+    "technologies": [
+      "Cloudflare",
+      "Google Tag Manager",
+      "Gorgias",
+      "Klaviyo",
+      "Microsoft Clarity",
+      "Okendo",
+      "OneTrust",
+      "Shop Pay",
+      "Shopify",
+      "Yotpo"
+    ],
+    "categories": {
+      "Analytics": [
+        "Google Tag Manager",
+        "Microsoft Clarity"
+      ],
+      "CDN & Hosting": [
+        "Cloudflare"
+      ],
+      "Chat & Support": [
+        "Gorgias"
+      ],
+      "Ecommerce": [
+        "Shopify"
+      ],
+      "Marketing & CRM": [
+        "Klaviyo"
+      ],
+      "Payments": [
+        "Shop Pay"
+      ],
+      "Privacy & Consent": [
+        "OneTrust"
+      ],
+      "Reviews": [
+        "Okendo",
+        "Yotpo"
+      ]
+    },
+    "cms": [],
+    "ecommerce": [
+      "Shopify"
+    ],
+    "frontend": [],
+    "cdn": [
+      "Cloudflare"
+    ],
+    "analytics": [
+      "Google Tag Manager",
+      "Microsoft Clarity"
+    ],
+    "marketing": [
+      "Klaviyo"
+    ],
+    "payments": [
+      "Shop Pay"
+    ],
+    "chat": [
+      "Gorgias"
+    ],
+    "detectedDetails": [
+      {
+        "name": "Google Tag Manager",
+        "category": "Analytics",
+        "version": null,
+        "confidence": 80,
+        "evidence": [
+          "html"
+        ]
+      },
+      {
+        "name": "Microsoft Clarity",
+        "category": "Analytics",
+        "version": null,
+        "confidence": 80,
+        "evidence": [
+          "html"
+        ]
+      },
+      {
+        "name": "Cloudflare",
+        "category": "CDN & Hosting",
+        "version": null,
+        "confidence": 100,
+        "evidence": [
+          "header:cf-ray",
+          "header:server"
+        ]
+      },
+      {
+        "name": "Gorgias",
+        "category": "Chat & Support",
+        "version": null,
+        "confidence": 80,
+        "evidence": [
+          "html"
+        ]
+      },
+      {
+        "name": "Shopify",
+        "category": "Ecommerce",
+        "version": null,
+        "confidence": 100,
+        "evidence": [
+          "header:powered-by",
+          "cookie:_shopify_essential",
+          "html"
+        ]
+      },
+      {
+        "name": "Klaviyo",
+        "category": "Marketing & CRM",
+        "version": null,
+        "confidence": 80,
+        "evidence": [
+          "html"
+        ]
+      },
+      {
+        "name": "Shop Pay",
+        "category": "Payments",
+        "version": null,
+        "confidence": 80,
+        "evidence": [
+          "html"
+        ]
+      },
+      {
+        "name": "OneTrust",
+        "category": "Privacy & Consent",
+        "version": null,
+        "confidence": 80,
+        "evidence": [
+          "html"
+        ]
+      },
+      {
+        "name": "Okendo",
+        "category": "Reviews",
+        "version": null,
+        "confidence": 80,
+        "evidence": [
+          "html"
+        ]
+      },
+      {
+        "name": "Yotpo",
+        "category": "Reviews",
+        "version": null,
+        "confidence": 80,
+        "evidence": [
+          "html"
+        ]
+      }
+    ],
+    "hasSsl": true,
+    "server": "cloudflare",
+    "generator": null,
+    "checkedAt": "2026-12-03T06:19:21.755538+00:00",
+    "pageTitle": "ColourPop® Cosmetics",
+    "metaDescription": "Shop ColourPop® top-rated makeup for eyes, lips & face. From Super Shock Shadow to glossy balms & liners, plus iconic collabs. Find your match - shop now!",
+    "language": "en",
+    "socialLinks": {
+      "twitter": "https://x.com/colourpopco",
+      "instagram": "https://instagram.com/colourpopcosmetics"
+    }
+  }
+]
